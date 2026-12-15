@@ -1,0 +1,5 @@
+{
+  "name": "Status Monitor",
+  "description": "Real-time uptime observability, multi-protocol HTTP/TLS probing, crash-safe alert state machine, latency waterfall analytics, and incident command center.",
+  "requestFramePermissions": []
+}
